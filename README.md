@@ -1,4 +1,4 @@
-# EZYMART PRO 2K26 — Next-Gen E-Commerce Web Application
+# EZYMART — Next-Gen E-Commerce Web Application
 
 A complete, responsive, client-side E-Commerce web application built with **HTML5, CSS3, and Vanilla JavaScript (ES6+)** using `localStorage` for real-time state persistence across all pages.
 
